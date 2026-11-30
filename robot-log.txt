@@ -1,4 +1,4 @@
-Run 10100  Mon Nov 30 20:06:01 UTC 2026
+Run 10101  Mon Nov 30 20:16:57 UTC 2026
 Trigger: workflow_dispatch
 
 --- what the robot found ---
@@ -17,18 +17,18 @@ Robot build 2026-11-30a (TWO PICTURE PLACES (shop, 30 Nov: "give me the option i
 Database: https://oscpunukbyosckrmopeh.supabase.co  key: service_role
 Catalogue: 338 frames. Waiting for a cut-out: 0.
 Nothing to do.
-MOVE: 50 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 287 frame(s) still have their photo on Cloudinary.
-    moved MICHAL JACK FINK 8293 C8 (pmwq3hlso37): 2575 KB copied
-    moved MICHAL JACK FINK TR055 C8 (pmwq3jadt19): 1952 KB copied
-    moved MICHAL JACK FINK 8293 C12 (pmwq3kgwh40): 2215 KB copied
-    moved MICHAL JACK FINK TR055 C12 (pmwq3rb4o8): 2221 KB copied
-    moved MICHAL JACK FINK TR032 C8 (pmwq3toit99): 1732 KB copied
-    moved MICHAL JACK FINK 8281 C13 (pmwq3ulys60): 1964 KB copied
-    moved MICHAL JACK IRON TR027 C4 (pmwq4fse722): 2269 KB copied
-    moved MICHAL JACK IRON TR008 C7 (pmwq4h0cs60): 2007 KB copied
-    moved MICHAL JACK IRON TR008 C5 (pmwq4hylv82): 1631 KB copied
-    moved MICHAL JACK IRON TR002 C4 (pmwq4kdnn24): 2151 KB copied
-  MOVE: 60 of 1000 moved -- the next ones in about 10 minutes.
+MOVE: 60 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 277 frame(s) still have their photo on Cloudinary.
+    moved MICHAL JACK IRON TR002 C1 (pmwq4ll6o39): 1655 KB copied
+    moved MICHAL JACK IRON TR002 C3 (pmwq4mjop21): 1893 KB copied
+    moved MICHAL JACK IRON 2007 C1 (pmwq4nwyg74): 2150 KB copied
+    moved MICHAL JACK IRON 23113 C1 (pmwq54fex5): 1584 KB copied
+    moved MICHAL JACK IRON 23081 C6 (pmwq55qps38): 2003 KB copied
+    moved MICHAL JACK IRON 23117 C6 (pmwq5796871): 1742 KB copied
+    moved MICHAL JACK IRON 23085 C6 (pmwq58blq96): 1933 KB copied
+    moved MICHAL JACK IRON 23085 C1 (pmwq591o747): 1504 KB copied
+    moved MICHAL JACK IRON 23083 C1 (pmwq59wjv90): 1597 KB copied
+    moved MICHAL JACK IRON 23083 C5 (pmwq5aok271): 1838 KB copied
+  MOVE: 70 of 1000 moved -- the next ones in about 10 minutes.
 
 --- robot checks (TO CHECK) ---
   12X MINI GIANIZ 622: NEEDS A LOOK — FRONT picture reader: its free limit is used up — asks again at 13:30 · 30° LEFT picture reader: its free limit is used up — asks again at 13:30 · 30° RIGHT picture reader: its free limit is used up — asks again at 13:30
