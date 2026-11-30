@@ -1,17 +1,17 @@
-Run 10107  Mon Nov 30 21:20:16 UTC 2026
+Run 10108  Mon Nov 30 21:32:49 UTC 2026
 
 Database: https://oscpunukbyosckrmopeh.supabase.co  key: service_role
 Catalogue: 338 frames. Waiting for a cut-out: 0.
 Nothing to do.
-MOVE: 120 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 217 frame(s) still have their photo on Cloudinary.
-    moved ELLEN COOPER 87808 (pmwuf95xa53): 2484 KB copied
-    moved ELLEN COOPER 87805 (pmwufbfi414): 2056 KB copied
-    moved ELLEN COOPER 87803 (pmwufc1w198): 2268 KB copied
-    moved WINDY 180295 (pmwvry5t470): 1873 KB copied
-    moved WINDY 180295 (pmwvrz1kk83): 2171 KB copied
-    moved WINDY 180291 (pmwvrzswq41): 2134 KB copied
-    moved WINDY 180292 (pmwvs2lsm73): 4540 KB copied
-    moved WINDY 180293 (pmwvs97bm93): 1963 KB copied
-    moved WINDY 180297 (pmwvsa4oc50): 1823 KB copied
-    moved NXT BOYZ 265703 (pmwvsg3p447): 2133 KB copied
-  MOVE: 130 of 1000 moved -- the next ones in about 10 minutes.
+MOVE: 130 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 207 frame(s) still have their photo on Cloudinary.
+    moved NXT BOYZ 265703 (pmwvsivi157): 1771 KB copied
+    moved VINCENT CARLO RUDIN 22219 (pmwvsk7r238): 4650 KB copied
+    moved VINCENT CARLO RUDIN 22219 (pmwvsmeec94): 1736 KB copied
+    moved VINCENT CARLO RUDIN 22212 (pmwvsni5a72): 4113 KB copied
+    moved VINCENT CARLO RUDIN 22212 (pmwvsoa2o18): 1782 KB copied
+    moved VINCENT CARLO RUDIN 93168 (pmwvspmih45): 1959 KB copied
+    moved VINCENT CARLO RUDIN 93168 (pmwvsqctb96): 2165 KB copied
+    moved VINCENT CARLO RUDIN 80051 (pmwvsvdh822): 1891 KB copied
+    moved VINCENT CARLO RUDIN 80051 (pmwvsw9cl46): 1710 KB copied
+    moved VINCENT CARLO RUDIN 80051 (pmwvsx0bu85): 1852 KB copied
+  MOVE: 140 of 1000 moved -- the next ones in about 10 minutes.
