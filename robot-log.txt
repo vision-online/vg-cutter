@@ -1,4 +1,4 @@
-Run 10096  Mon Nov 30 19:24:34 UTC 2026
+Run 10097  Mon Nov 30 19:36:28 UTC 2026
 Trigger: workflow_dispatch
 
 --- what the robot found ---
@@ -17,18 +17,18 @@ Robot build 2026-11-30a (TWO PICTURE PLACES (shop, 30 Nov: "give me the option i
 Database: https://oscpunukbyosckrmopeh.supabase.co  key: service_role
 Catalogue: 338 frames. Waiting for a cut-out: 0.
 Nothing to do.
-MOVE: 10 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 327 frame(s) still have their photo on Cloudinary.
-    moved MIGHTY QUEEN 9003 (pmwn9387l19): 1254 KB copied
-    moved MIGHTY QUEEN 9003 (pmwn957zy6): 1305 KB copied
-    moved MIGHTY QUEEN YX030 (pmwn96hpf75): 1393 KB copied
-    moved ENCANTO PLUS 241437 (pmwn9h20878): 1104 KB copied
-    moved ENCANTO PLUS 241422 (pmwn9iml673): 1818 KB copied
-    moved ENCANTO PLUS 241436 (pmwn9k6od30): 1384 KB copied
-    moved ENCANTO PLUS 241437 (pmwn9lgef54): 1290 KB copied
-    moved ENCANTO PLUS 241436 (pmwn9md5j15): 1596 KB copied
-    moved ENCANTO PLUS 241435 (pmwn9nfmg79): 1671 KB copied
-    moved COLLINS KNOA 86004 (pmwn9zg9980): 1818 KB copied
-  MOVE: 20 of 1000 moved -- the next ones in about 10 minutes.
+MOVE: 20 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 317 frame(s) still have their photo on Cloudinary.
+    moved COLLINS KNOA (pmwna15jw46): 2389 KB copied
+    moved COLLINS KNOA 86005 (pmwna276v49): 3189 KB copied
+    moved COLLINS KNOA 86007 (pmwna3say60): 2082 KB copied
+    moved COLLINS KNOA (pmwna5c8q77): 2148 KB copied
+    moved COLLINS KNOA 86006 (pmwna69cd26): 1778 KB copied
+    moved COLLINS KNOA 86008 (pmwna7rky65): 1678 KB copied
+    moved COLLINS KNOA 86003 (pmwna95bl63): 1912 KB copied
+    moved TOM HARDY FSURE 5108 (pmwon9tyr50): 1791 KB copied
+    moved TOM HARDY FSURE 5107 (pmwonc6bw47): 1625 KB copied
+    moved TOM HARDY FSURE 5101 (pmwondlss8): 2243 KB copied
+  MOVE: 30 of 1000 moved -- the next ones in about 10 minutes.
 
 --- robot checks (TO CHECK) ---
 ROBOT CHECKS: 131 frame(s) in TO CHECK, nothing changed since the last check (18:06 UTC).
