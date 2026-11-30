@@ -1,17 +1,17 @@
-Run 10116  Mon Nov 30 22:53:04 UTC 2026
+Run 10117  Mon Nov 30 23:02:35 UTC 2026
 
 Database: https://oscpunukbyosckrmopeh.supabase.co  key: service_role
 Catalogue: 338 frames. Waiting for a cut-out: 0.
 Nothing to do.
-MOVE: 210 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 127 frame(s) still have their photo on Cloudinary.
-    moved 12X BLACK 4802 (pmwynjj9k0): 2148 KB copied
-    moved 12X BLACK 4802 (pmwynkekd16): 2394 KB copied
-    moved 12X AIRR 3015 (pmwynm6xb91): 1763 KB copied
-    moved 12X AIRR 3015 (pmwynn3hc88): 2114 KB copied
-    moved 12X AIRR 3015 (pmwyno14b91): 2025 KB copied
-    moved 12X BLACK 4810 (pmwynphma31): 2194 KB copied
-    moved 12X BLACK 4810 (pmwynqicg70): 2198 KB copied
-    moved 12X BLACK 4806 (pmwynrigq23): 2147 KB copied
-    moved 12X AIRR 3002 (pmwynsic492): 1930 KB copied
-    moved 12X AIRR (pmwyntiz713): 2015 KB copied
-  MOVE: 220 of 1000 moved -- the next ones in about 10 minutes.
+MOVE: 220 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 117 frame(s) still have their photo on Cloudinary.
+    moved 12X AIRR 3002 (pmwynuhi716): 1862 KB copied
+    moved 12X AIRR 3002 (pmwynv6mi61): 1646 KB copied
+    moved 12X BLACK 4802 (pmwyo8a5c0): 2103 KB copied
+    moved 12X LITE 1906 (pmwyoe5rf3): 1682 KB copied
+    moved 12X LITE 1906 (pmwyoh3mr67): 2200 KB copied
+    moved 12X LITE 1910 (pmwyohz9o49): 1829 KB copied
+    moved 12X LITE 1910 (pmwyoirjp11): 1569 KB copied
+    moved 12X LITE 1902 (pmwyol93s46): 1933 KB copied
+    moved 12X AIRR 3002 (pmwyopmy749): 1739 KB copied
+    moved 12X MINI GIANIZ 607 (pmwyor53l62): 1694 KB copied
+  MOVE: 230 of 1000 moved -- the next ones in about 10 minutes.
