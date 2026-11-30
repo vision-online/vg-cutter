@@ -1,17 +1,17 @@
-Run 10113  Mon Nov 30 22:24:22 UTC 2026
+Run 10114  Mon Nov 30 22:34:30 UTC 2026
 
 Database: https://oscpunukbyosckrmopeh.supabase.co  key: service_role
 Catalogue: 338 frames. Waiting for a cut-out: 0.
 Nothing to do.
-MOVE: 180 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 157 frame(s) still have their photo on Cloudinary.
-    moved 12X WIRE 512 (pmwx87ns546): 1936 KB copied
-    moved 12X WIRE 511 (pmwx88xqd90): 2560 KB copied
-    moved 12X WIRE 511 (pmwx89rek53): 5091 KB copied
-    moved 12X PRO 5703 (pmwx8anwn83): 2505 KB copied
-    moved 12X PRO 5703 (pmwx8bqll63): 2353 KB copied
-    moved 12X PRO 5703 (pmwx8cl7592): 2078 KB copied
-    moved CARNIVAL WONDER 9909 (pmwx8dlgi16): 2094 KB copied
-    moved CARNIVAL WONDER 9909 (pmwx8ehtf45): 2257 KB copied
-    moved 12X LITE 1901 (pmwx8hdxt67): 1700 KB copied
-    moved 12X AIRR 3015 (pmwx8jj8y18): 2101 KB copied
-  MOVE: 190 of 1000 moved -- the next ones in about 10 minutes.
+MOVE: 190 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 147 frame(s) still have their photo on Cloudinary.
+    moved 12X MINI GIANIZ 605 (pmwx8kpbl48): 1747 KB copied
+    moved 12X MINI GIANIZ 605 (pmwx8lg4t87): 1647 KB copied
+    moved 12X MINI GIANIZ 605 (pmwx8m7e970): 1869 KB copied
+    moved 12X MINI GIANIZ 624 (pmwx8n9y922): 1737 KB copied
+    moved 12X MINI GIANIZ 614 (pmwx8o2aa85): 1874 KB copied
+    moved 12X LITE 1903 (pmwxfcm0v48): 1916 KB copied
+    moved 12X LITE 1904 (pmwxfdz5448): 1764 KB copied
+    moved 12X LITE 1905 (pmwxfeqn471): 1771 KB copied
+    moved 12X LITE 1904 (pmwxffifp33): 1858 KB copied
+    moved 12X LITE 1903 (pmwxfg9lv66): 1754 KB copied
+  MOVE: 200 of 1000 moved -- the next ones in about 10 minutes.
