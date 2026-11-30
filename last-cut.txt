@@ -1,17 +1,17 @@
-Run 10110  Mon Nov 30 21:50:22 UTC 2026
+Run 10111  Mon Nov 30 22:01:57 UTC 2026
 
 Database: https://oscpunukbyosckrmopeh.supabase.co  key: service_role
 Catalogue: 338 frames. Waiting for a cut-out: 0.
 Nothing to do.
-MOVE: 150 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 187 frame(s) still have their photo on Cloudinary.
-    moved SPARKS 118 (pmwvugugz11): 1640 KB copied
-    moved SPARKS 102 (pmwvuhfnw54): 2042 KB copied
-    moved CA ESSENTIAL 860 (pmwvuoozp80): 1830 KB copied
-    moved SPARKS 009 (pmwvuqj6f62): 1780 KB copied
-    moved SPARKS 009 (pmwvur7vs85): 1570 KB copied
-    moved SPARKS 102 (pmwvutg5b59): 1766 KB copied
-    moved CA ESSENTIAL 860 (pmwvuzs3h31): 2586 KB copied
-    moved SPARKS 118 (pmwvv160u81): 1682 KB copied
-    moved SPARKS MOD - 23 (pmwx60jct34): 5308 KB copied
-    moved SPARKS MOD 14 (pmwx61m2x56): 1903 KB copied
-  MOVE: 160 of 1000 moved -- the next ones in about 10 minutes.
+MOVE: 160 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 177 frame(s) still have their photo on Cloudinary.
+    moved SPARKS MOD 17 (pmwx64n8r85): 1963 KB copied
+    moved SPARKS MOD 14 (pmwx65f7m57): 1896 KB copied
+    moved SPARKS MOD 15 (pmwx667b679): 4815 KB copied
+    moved SPARKS MOD 19 (pmwx670gz49): 1761 KB copied
+    moved SPARKS MOD 19 (pmwx683ea75): 1833 KB copied
+    moved TOM HARDY MROMU 99519906 (pmwx6rmfa99): 1433 KB copied
+    moved TOM HARDY 99519904 (pmwx6tbz641): 1431 KB copied
+    moved TOM & HERRY HD 2406 (pmwx6wjzh81): 4962 KB copied
+    moved TOM & HERRY HD 2413 (pmwx6yab121): 1982 KB copied
+    moved TOM & HERRY HD 1551 (pmwx6z1ld54): 1971 KB copied
+  MOVE: 170 of 1000 moved -- the next ones in about 10 minutes.
