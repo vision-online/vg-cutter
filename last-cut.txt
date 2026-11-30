@@ -1,17 +1,17 @@
-Run 10109  Mon Nov 30 21:41:27 UTC 2026
+Run 10110  Mon Nov 30 21:50:22 UTC 2026
 
 Database: https://oscpunukbyosckrmopeh.supabase.co  key: service_role
 Catalogue: 338 frames. Waiting for a cut-out: 0.
 Nothing to do.
-MOVE: 140 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 197 frame(s) still have their photo on Cloudinary.
-    moved MIGHTY QUEEN (pmwvsyk4q85): 1820 KB copied
-    moved SPARKS MOD 17 (pmwvttsyk48): 1857 KB copied
-    moved SPARKS MOD 17 (pmwvtupgz23): 2062 KB copied
-    moved SPARKS MOD 14 (pmwvtvht957): 1969 KB copied
-    moved SPARKS MOD 14 (pmwvtwpv82): 1566 KB copied
-    moved SPARKS MOD 14 (pmwvty4d154): 2039 KB copied
-    moved SPARKS 235 (pmwvtzihs3): 2028 KB copied
-    moved SPARKS MOD 15 (pmwvu900i31): 1926 KB copied
-    moved SPARKS MOD 14 (pmwvu9u4i6): 1892 KB copied
-    moved SPARKS 001 (pmwvugdzb28): 1598 KB copied
-  MOVE: 150 of 1000 moved -- the next ones in about 10 minutes.
+MOVE: 150 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 187 frame(s) still have their photo on Cloudinary.
+    moved SPARKS 118 (pmwvugugz11): 1640 KB copied
+    moved SPARKS 102 (pmwvuhfnw54): 2042 KB copied
+    moved CA ESSENTIAL 860 (pmwvuoozp80): 1830 KB copied
+    moved SPARKS 009 (pmwvuqj6f62): 1780 KB copied
+    moved SPARKS 009 (pmwvur7vs85): 1570 KB copied
+    moved SPARKS 102 (pmwvutg5b59): 1766 KB copied
+    moved CA ESSENTIAL 860 (pmwvuzs3h31): 2586 KB copied
+    moved SPARKS 118 (pmwvv160u81): 1682 KB copied
+    moved SPARKS MOD - 23 (pmwx60jct34): 5308 KB copied
+    moved SPARKS MOD 14 (pmwx61m2x56): 1903 KB copied
+  MOVE: 160 of 1000 moved -- the next ones in about 10 minutes.
