@@ -1,8 +1,11 @@
-Run 11306  Wed Dec  9 04:25:01 UTC 2026
+Run 11342  Wed Dec  9 10:10:51 UTC 2026
 
+Model loaded: ZhengPeng7/BiRefNet_HR-matting at 2048 px
+    thin dark rim: about 2 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (1 clean lens holes)
     lens step: lenses 67610 + 64046 px (found by two openings, SAM: nothing to add); 2353 pixels of glass cleared
     sheet-ring peel (local wall colour): 280 px taken off the edge
-    AI outer edge: 38737 px of the outline from the AI, 642 px kept the robot's (they disagree there), 1120 px kept because the photo disagreed, 0 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 180 px changed
+    AI outer edge: 38737 px of the outline from the AI, 642 px kept the robot's (they disagree there), 1121 px kept because the photo disagreed, 0 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 180 px changed
     glass check: the demo is clear (0.0% left)
     the frame fills 57% of the photo's width
     whole-frame pixel check not used: 12238 of 24326 frame pixels missing -- too many to be the cut's fault, left for a person
@@ -16,7 +19,11 @@ Run 11306  Wed Dec  9 04:25:01 UTC 2026
     RIM CHECK: left rim only 7% of the other side near the top -> kept off the website
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (976x516)
-    C BiRefNet HR-matting, 2048 dots, soft edges: cut in 106 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the left lens (top, 7% of the other side). Not published --
+    C BiRefNet HR-matting (2048 dots): 13 steps in 134 s; raw scan keeps 147 sheet-coloured dots, the finished cut 832 -- robot's checks: Robot check: the rim came out thinner on the left lens (top, 7% of the other side). Not pu
+/home/runner/work/vg-cutter/vg-cutter/vg_cut.py:670: UserWarning: Image values should be in [0, 1], but image.max() is 1.0000000298023224.
+  a = estimate_alpha_cf(rgb_s, tri_s.astype(np.float64))
+    D BiRefNet V2 (new): BiRefNet-V2-DIS5K: 1 steps in 39 s; raw scan keeps 75 sheet-coloured dots, the finished cut 75 -- robot's checks: the cut stopped: Trimap did not contain foreground values (values >= 0.900000)
+    D2 BiRefNet V2 (new): BiRefNet-V2-HRSOD: 1 steps in 38 s; raw scan keeps 1809266 sheet-coloured dots, the finished cut 1809266 -- robot's checks: the cut stopped: Trimap did not contain background values (values <= 0.100000)
     thin dark rim: about 2 px thick, edge band 2 px (was 15) so the line keeps a solid core
     rim type: not set (0 clean lens holes)
     lens step: lenses 67610 + 64046 px (found by two openings, SAM: nothing to add); 119935 pixels of glass cleared
@@ -36,8 +43,7 @@ Run 11306  Wed Dec  9 04:25:01 UTC 2026
     RIM CHECK: both rims match (thinnest spot 85% of the other side)
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (979x512)
-    E BEN2, at the photo's own size: cut in 31 s
-    TOM HARDY FSURE 5108: A 63.6%; B 63.4%
+    E BEN2: 13 steps in 38 s; raw scan keeps 108617 sheet-coloured dots, the finished cut 12449
 Model loaded: ZhengPeng7/BiRefNet at 1024 px
     thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
     rim type: not set (0 clean lens holes)
@@ -52,7 +58,7 @@ Model loaded: ZhengPeng7/BiRefNet at 1024 px
     RIM CHECK: both rims match (thinnest spot 86% of the other side)
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (1060x495)
-    A ROBOT TODAY: BiRefNet, looks at 1024 dots: cut in 37 s
+    A ROBOT TODAY (BiRefNet, 1024 dots): 12 steps in 41 s; raw scan keeps 118132 sheet-coloured dots, the finished cut 8006
 Model loaded: ZhengPeng7/BiRefNet_HR at 2048 px
     thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
     rim type: not set (0 clean lens holes)
@@ -68,7 +74,7 @@ Model loaded: ZhengPeng7/BiRefNet_HR at 2048 px
     RIM CHECK: both rims match (thinnest spot 80% of the other side)
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (1061x493)
-    B BiRefNet HR, looks at 2048 dots: cut in 92 s
+    B BiRefNet HR (2048 dots): 12 steps in 131 s; raw scan keeps 118149 sheet-coloured dots, the finished cut 6779
 Model loaded: ZhengPeng7/BiRefNet_HR-matting at 2048 px
     thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
     rim type: not set (1 clean lens holes)
@@ -88,7 +94,17 @@ Model loaded: ZhengPeng7/BiRefNet_HR-matting at 2048 px
     RIM CHECK: right rim only 42% of the other side near the bottom -> kept off the website
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (1060x497)
-    C BiRefNet HR-matting, 2048 dots, soft edges: cut in 94 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the right lens (bottom, 42% of the other side). Not publish
+    C BiRefNet HR-matting (2048 dots): 13 steps in 128 s; raw scan keeps 152 sheet-coloured dots, the finished cut 5051 -- robot's checks: Robot check: the rim came out thinner on the right lens (bottom, 42% of the other side). N
+    rim type: not set (0 clean lens holes)
+    lens step skipped, nothing changed: lens size out of range (5%, 5% of the frame box)
+    sheet-ring peel (local wall colour): 22291 px taken off the edge
+    AI outer edge: 33482 px of the outline from the AI, 6157 px kept the robot's (they disagree there), 15663 px kept because the photo disagreed, 0 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 0 px changed
+    GLASS CHECK: the demo lenses did not clear (openings found: 0) -> kept off the website
+    the frame is SIDEWAYS in the photo (289 wide x 691 tall) -> REJECTED, re-shoot
+    arms beside the frame: 64.2% of its width -> REJECTED, re-shoot (nothing was cut)
+    shop photo on white made (322x788)
+    D BiRefNet V2 (new): BiRefNet-V2-DIS5K: 12 steps in 60 s; raw scan keeps 520865 sheet-coloured dots, the finished cut 64927 -- robot's checks: Please re-take this photo: an arm shows beside the frame, so the phone was held at an angl
+    D2 BiRefNet V2 (new): BiRefNet-V2-HRSOD: 1 steps in 36 s; raw scan keeps 0 sheet-coloured dots, the finished cut 0 -- robot's checks: the cut stopped: Trimap did not contain foreground values (values >= 0.900000)
     thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
     rim type: not set (0 clean lens holes)
     lens step: lenses 66073 + 70212 px (found by two openings, SAM: nothing to add); 130165 pixels of glass cleared
@@ -102,21 +118,5 @@ Model loaded: ZhengPeng7/BiRefNet_HR-matting at 2048 px
     RIM CHECK: both rims match (thinnest spot 86% of the other side)
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (1060x496)
-    E BEN2, at the photo's own size: cut in 26 s
-Model loaded: ZhengPeng7/BiRefNet at 1024 px
-    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
-    rim type: not set (0 clean lens holes)
-    lens step: lenses 66073 + 70212 px (found by two openings, SAM: nothing to add); 130076 pixels of glass cleared
-    sheet-ring peel (local wall colour): 1406 px taken off the edge
-    AI outer edge: 28148 px of the outline from the AI, 0 px kept the robot's (they disagree there), 1638 px kept because the photo disagreed, 122 see-through rim px made solid, 4 pin-holes closed, 0 specks on the sheet cleared, 486 px changed
-    size check: frame works out at 139 mm (typed 50 + 20 -> about 139 mm expected)
-    glass check: the demo is clear (0.0% left)
-    the frame fills 62% of the photo's width
-    WHOLE-FRAME PIXEL CHECK: 50622 px of frame measured on the photo; 5021 px the cut had lost put back from the photo; check: 0 missing
-    THE TWO SIDES MATCH: 1852 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
-    RIM CHECK: both rims match (thinnest spot 86% of the other side)
-    arms above the frame: 0.0% (below 2.5%, no note)
-    shop photo on white made (1062x496)
-    H ROBOT TODAY, scanning the DARK HELPER picture: cut in 37 s
-    INTACT 6075: A 95.2%; C 97.0%; E 95.2%; H 95.2%
-  AI SCAN TEST ready -- open ai-scan.md in the vg-cutter repo to see the pictures
+    E BEN2: 12 steps in 35 s; raw scan keeps 118033 sheet-coloured dots, the finished cut 8417
+  AI STEPS TEST ready -- open ai-steps.md in the vg-cutter repo to see the pictures
