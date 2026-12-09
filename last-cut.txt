@@ -1,14 +1,8 @@
-Run 10129  Tue Dec  1 00:44:50 UTC 2026
+Run 11292  Wed Dec  9 01:54:58 UTC 2026
 
 Database: https://oscpunukbyosckrmopeh.supabase.co  key: service_role
-Catalogue: 338 frames. Waiting for a cut-out: 0.
-Nothing to do.
-MOVE: 330 of 1000 frame(s) moved so far for this wish (2026-11-30T18:57); 7 frame(s) still have their photo on Cloudinary.
-    moved 12X MINI GIANIZ 607 (pmwyplct25): 794 KB copied
-    moved 12X MINI GIANIZ 601 (pmwypm57435): 799 KB copied
-    moved MICHAL JACK IRON 23085 C2 (pmx01cl1a7): 736 KB copied
-    moved MICHAL JACK IRON 23117 C5 (pmx01dmha58): 763 KB copied
-    moved MICHAL JACK IRON 23129 C3 (pmx01nu1e46): 875 KB copied
-    moved MICHAL JACK IRON 23129 C2 (pmx01p67l77): 732 KB copied
-    moved ARESTARTS 17210 (pmx1jg7j334): 539 KB copied
-  MOVE: Done: no more frames with their photo on Cloudinary (337 moved).
+AI CUT TEST of 3 frame(s). Picture models to ask: gemini-3.1-flash-lite-image, gemini-2.5-flash-image, gemini-3.1-flash-image, gemini-nano-banana-2.1, gemini-3-pro-image, gemini-3-pro-image-preview. Nothing is saved.
+    BYE BYE 260816: Gemini gave no picture -- the robot's cut-out has another shape (750x224) than the photo (1400x788): not compared / gemini-3.1-flash-lite-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-3.1-flash-lite-image (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}} / gemini-2.5-flash-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-2.5-flash-preview-image (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_
+    TOM HARDY FSURE 5108: Gemini gave no picture -- gemini-3.1-flash-lite-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-3.1-flash-lite-image (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}} / gemini-2.5-flash-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-2.5-flash-preview-image (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}} / gemini-3.1-flash-image interactions/2K: HTTP 429 {"error":{"message":"Rate lim
+    INTACT 6075: Gemini gave no picture -- gemini-3.1-flash-lite-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-3.1-flash-lite-image (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}} / gemini-2.5-flash-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-2.5-flash-preview-image (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}} / gemini-3.1-flash-image interactions/2K: HTTP 429 {"error":{"message":"R
+  AI CUT TEST ready -- open ai-cut.md in the vg-cutter repo to see the pictures
