@@ -1,8 +1,122 @@
-Run 11292  Wed Dec  9 01:54:58 UTC 2026
+Run 11306  Wed Dec  9 04:25:01 UTC 2026
 
-Database: https://oscpunukbyosckrmopeh.supabase.co  key: service_role
-AI CUT TEST of 3 frame(s). Picture models to ask: gemini-3.1-flash-lite-image, gemini-2.5-flash-image, gemini-3.1-flash-image, gemini-nano-banana-2.1, gemini-3-pro-image, gemini-3-pro-image-preview. Nothing is saved.
-    BYE BYE 260816: Gemini gave no picture -- the robot's cut-out has another shape (750x224) than the photo (1400x788): not compared / gemini-3.1-flash-lite-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-3.1-flash-lite-image (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}} / gemini-2.5-flash-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-2.5-flash-preview-image (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_
-    TOM HARDY FSURE 5108: Gemini gave no picture -- gemini-3.1-flash-lite-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-3.1-flash-lite-image (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}} / gemini-2.5-flash-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-2.5-flash-preview-image (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}} / gemini-3.1-flash-image interactions/2K: HTTP 429 {"error":{"message":"Rate lim
-    INTACT 6075: Gemini gave no picture -- gemini-3.1-flash-lite-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-3.1-flash-lite-image (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}} / gemini-2.5-flash-image interactions/2K: HTTP 429 {"error":{"message":"Rate limit exceeded for model gemini-2.5-flash-preview-image (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.","code":"too_many_requests"}} / gemini-3.1-flash-image interactions/2K: HTTP 429 {"error":{"message":"R
-  AI CUT TEST ready -- open ai-cut.md in the vg-cutter repo to see the pictures
+    lens step: lenses 67610 + 64046 px (found by two openings, SAM: nothing to add); 2353 pixels of glass cleared
+    sheet-ring peel (local wall colour): 280 px taken off the edge
+    AI outer edge: 38737 px of the outline from the AI, 642 px kept the robot's (they disagree there), 1120 px kept because the photo disagreed, 0 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 180 px changed
+    glass check: the demo is clear (0.0% left)
+    the frame fills 57% of the photo's width
+    whole-frame pixel check not used: 12238 of 24326 frame pixels missing -- too many to be the cut's fault, left for a person
+    ring: left lens -- rim missing or thin in 56 of 72 directions, too much to rebuild safely, left as is
+    ring: left lens -- closed, 253 px of rim brought back (traced, rim 6 px thick)
+    ring: right lens -- closed, 64 px of rim brought back (traced, rim 6 px thick)
+    ring: 58 px of hairline cracks in the rim sealed
+    ring: 77 px added along the outer edge of the lower rim (the cut ended inside the rim)
+    rim check after closing the ring: saved picture 7% | repaired pixels counted as solid 7%
+    note: the rim under the lenses is 32% as thick as the rest of its own ring (shown only, not a rejection; a frame with a heavy top rim reads low by nature)
+    RIM CHECK: left rim only 7% of the other side near the top -> kept off the website
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (976x516)
+    C BiRefNet HR-matting, 2048 dots, soft edges: cut in 106 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the left lens (top, 7% of the other side). Not published --
+    thin dark rim: about 2 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (0 clean lens holes)
+    lens step: lenses 67610 + 64046 px (found by two openings, SAM: nothing to add); 119935 pixels of glass cleared
+    sheet-ring peel (local wall colour): 1755 px taken off the edge
+    AI outer edge: 26420 px of the outline from the AI, 170 px kept the robot's (they disagree there), 2313 px kept because the photo disagreed, 14 see-through rim px made solid, 46 pin-holes closed, 0 specks on the sheet cleared, 940 px changed
+    levelled: the frame was -0.3 degrees off, turned straight
+    size check: frame works out at 121 mm (typed 46 + 19 -> about 130 mm expected)
+    glass check: the demo is clear (0.0% left)
+    the frame fills 57% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 23990 px of frame measured on the photo; 5302 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 2940 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    ring: thin dark-wire frame (the line is about 5 px wide) -- the wire repair is used, not the plastic-rim one
+    ring: 2 px of the dark line brought back from the photo (2 directions had lost it)
+    ring: 587 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
+    rim check after closing the ring: saved picture 68% | repaired pixels counted as solid 68%
+    trimmed 220 px of pale wall/floor beyond the rim's dark outer edge (final rim balance 85%, used for the decision)
+    RIM CHECK: both rims match (thinnest spot 85% of the other side)
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (979x512)
+    E BEN2, at the photo's own size: cut in 31 s
+    TOM HARDY FSURE 5108: A 63.6%; B 63.4%
+Model loaded: ZhengPeng7/BiRefNet at 1024 px
+    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (0 clean lens holes)
+    lens step: lenses 66073 + 70212 px (found by two openings, SAM: nothing to add); 130168 pixels of glass cleared
+    sheet-ring peel (local wall colour): 1449 px taken off the edge
+    AI outer edge: 28088 px of the outline from the AI, 0 px kept the robot's (they disagree there), 1793 px kept because the photo disagreed, 72 see-through rim px made solid, 4 pin-holes closed, 0 specks on the sheet cleared, 520 px changed
+    size check: frame works out at 139 mm (typed 50 + 20 -> about 139 mm expected)
+    glass check: the demo is clear (0.0% left)
+    the frame fills 62% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 50618 px of frame measured on the photo; 5395 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 1852 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    RIM CHECK: both rims match (thinnest spot 86% of the other side)
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (1060x495)
+    A ROBOT TODAY: BiRefNet, looks at 1024 dots: cut in 37 s
+Model loaded: ZhengPeng7/BiRefNet_HR at 2048 px
+    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (0 clean lens holes)
+    lens step: lenses 66073 + 70212 px (found by two openings, SAM: nothing to add); 130054 pixels of glass cleared
+    sheet-ring peel (local wall colour): 1406 px taken off the edge
+    AI outer edge: 28093 px of the outline from the AI, 0 px kept the robot's (they disagree there), 1844 px kept because the photo disagreed, 107 see-through rim px made solid, 4 pin-holes closed, 0 specks on the sheet cleared, 533 px changed
+    levelled: the frame was 0.3 degrees off, turned straight
+    size check: frame works out at 139 mm (typed 50 + 20 -> about 139 mm expected)
+    glass check: the demo is clear (0.0% left)
+    the frame fills 62% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 48989 px of frame measured on the photo; 3673 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 918 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    RIM CHECK: both rims match (thinnest spot 80% of the other side)
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (1061x493)
+    B BiRefNet HR, looks at 2048 dots: cut in 92 s
+Model loaded: ZhengPeng7/BiRefNet_HR-matting at 2048 px
+    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (1 clean lens holes)
+    lens step: lenses 66073 + 70212 px (found by two openings, SAM: nothing to add); 5688 pixels of glass cleared
+    sheet-ring peel (local wall colour): 242 px taken off the edge
+    AI outer edge: 37266 px of the outline from the AI, 8065 px kept the robot's (they disagree there), 3296 px kept because the photo disagreed, 0 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 145 px changed
+    glass check: the demo is clear (0.0% left)
+    the frame fills 62% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 50103 px of frame measured on the photo; 12194 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 1852 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    ring: right lens -- rim whole all round the lens, nothing to rebuild
+    ring: no gap found whose closing makes a lens a closed ring
+    ring: 53 px of hairline cracks in the rim sealed
+    ring: 506 px added along the outer edge of the lower rim (the cut ended inside the rim)
+    rim check after closing the ring: saved picture 42% | repaired pixels counted as solid 42%
+    trim of pale bits skipped: it would have broken or thinned the lower rim below the approval limit
+    RIM CHECK: right rim only 42% of the other side near the bottom -> kept off the website
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (1060x497)
+    C BiRefNet HR-matting, 2048 dots, soft edges: cut in 94 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the right lens (bottom, 42% of the other side). Not publish
+    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (0 clean lens holes)
+    lens step: lenses 66073 + 70212 px (found by two openings, SAM: nothing to add); 130165 pixels of glass cleared
+    sheet-ring peel (local wall colour): 1384 px taken off the edge
+    AI outer edge: 28152 px of the outline from the AI, 0 px kept the robot's (they disagree there), 1909 px kept because the photo disagreed, 56 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 648 px changed
+    size check: frame works out at 139 mm (typed 50 + 20 -> about 139 mm expected)
+    glass check: the demo is clear (0.0% left)
+    the frame fills 62% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 50511 px of frame measured on the photo; 6061 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 1852 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    RIM CHECK: both rims match (thinnest spot 86% of the other side)
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (1060x496)
+    E BEN2, at the photo's own size: cut in 26 s
+Model loaded: ZhengPeng7/BiRefNet at 1024 px
+    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (0 clean lens holes)
+    lens step: lenses 66073 + 70212 px (found by two openings, SAM: nothing to add); 130076 pixels of glass cleared
+    sheet-ring peel (local wall colour): 1406 px taken off the edge
+    AI outer edge: 28148 px of the outline from the AI, 0 px kept the robot's (they disagree there), 1638 px kept because the photo disagreed, 122 see-through rim px made solid, 4 pin-holes closed, 0 specks on the sheet cleared, 486 px changed
+    size check: frame works out at 139 mm (typed 50 + 20 -> about 139 mm expected)
+    glass check: the demo is clear (0.0% left)
+    the frame fills 62% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 50622 px of frame measured on the photo; 5021 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 1852 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    RIM CHECK: both rims match (thinnest spot 86% of the other side)
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (1062x496)
+    H ROBOT TODAY, scanning the DARK HELPER picture: cut in 37 s
+    INTACT 6075: A 95.2%; C 97.0%; E 95.2%; H 95.2%
+  AI SCAN TEST ready -- open ai-scan.md in the vg-cutter repo to see the pictures
