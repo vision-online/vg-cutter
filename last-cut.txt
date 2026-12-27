@@ -1,47 +1,5 @@
-Run 11998  Sun Dec 13 22:39:57 UTC 2026
+Run 12912  Sun Dec 27 20:52:30 UTC 2026
 
-    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
-    rim type: not set (0 clean lens holes)
-    lens step: lenses 70240 + 72980 px (found by two openings, SAM: nothing to add); 134897 pixels of glass cleared
-    sheet-ring peel (local wall colour): 2871 px taken off the edge
-    AI outer edge: 27884 px of the outline from the AI, 149 px kept the robot's (they disagree there), 2599 px kept because the photo disagreed, 141 see-through rim px made solid, 9 pin-holes closed, 0 specks on the sheet cleared, 976 px changed
-    levelled: the frame was -0.5 degrees off, turned straight
-    size check: frame works out at 137 mm (typed 54 + 17 -> about 144 mm expected)
-    glass check: the demo is clear (0.0% left)
-    the frame fills 63% of the photo's width
-    WHOLE-FRAME PIXEL CHECK: 44718 px of frame measured on the photo; 5399 px the cut had lost put back from the photo; check: 0 missing
-    THE TWO SIDES MATCH: 2150 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
-    ring: thin dark-wire frame (the line is about 6 px wide) -- the wire repair is used, not the plastic-rim one
-    ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
-    ring: the pale fill was left in place -- taking it away would have opened the ring (the dark line is not whole there)
-    rim check after closing the ring: saved picture 82% | repaired pixels counted as solid 82%
-    trimmed 489 px of pale wall/floor beyond the rim's dark outer edge (final rim balance 82%, used for the decision)
-    RIM CHECK: both rims match (thinnest spot 82% of the other side)
-    arms above the frame: 0.0% (below 2.5%, no note)
-    shop photo on white made (1076x483)
-    MICHAL JACK FINK TR032 C9, today: 55 s -- robot's checks pass
-    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
-    rim type: not set (0 clean lens holes)
-    lens step: lenses 70240 + 72980 px (found by two openings, SAM: nothing to add); 134897 pixels of glass cleared
-    AI ruler, after the lens openings: 6715 px of sheet taken off
-    sheet-ring peel (local wall colour): 3374 px taken off the edge
-    AI outer edge: 27549 px of the outline from the AI, 8142 px kept the robot's (they disagree there), 2341 px kept because the photo disagreed, 138 see-through rim px made solid, 17 pin-holes closed, 0 specks on the sheet cleared, 1074 px changed
-    glass check: the demo is clear (0.0% left)
-    the frame fills 63% of the photo's width
-    WHOLE-FRAME PIXEL CHECK: 44965 px of frame measured on the photo; 9887 px the cut had lost put back from the photo; check: 0 missing
-    THE TWO SIDES MATCH: 2071 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
-    AI ruler, after the whole-frame pixel check: 5036 px of sheet taken off
-    ring: thin dark-wire frame (the line is about 7 px wide) -- the wire repair is used, not the plastic-rim one
-    ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
-    ring: 2060 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
-    rim check after closing the ring: saved picture BROKEN | repaired pixels counted as solid BROKEN
-    AI ruler: 295 px of the frame's own colour made solid again
-    AI ruler, after the rim repair: 121 px of sheet taken off
-    RIM CHECK: the rim is broken through -> kept off the website
-    arms above the frame: 0.0% (below 2.5%, no note)
-    shop photo on white made (1075x478)
-    MICHAL JACK FINK TR032 C9, with the AI ruler: 182 s -- robot's checks: Robot check: the rim came out broken (a lens is open to the outside). Not published -- needs a look,
-    thin dark rim: about 6 px thick, edge band 2 px (was 15) so the line keeps a solid core
     rim type: not set (0 clean lens holes)
     lens step: lenses 69845 + 69274 px (found by two openings, SAM: nothing to add); 117254 pixels of glass cleared
     sheet-ring peel (local wall colour): 618 px taken off the edge
@@ -59,64 +17,106 @@ Run 11998  Sun Dec 13 22:39:57 UTC 2026
     RIM CHECK: left rim only 72% of the other side near the top -> kept off the website
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (1046x464)
-    SPARKS 235, today: 53 s -- robot's checks: Robot check: the rim came out thinner on the left lens (top, 72% of the other side). Not published -
+    A ROBOT TODAY: BiRefNet, looks at 1024 dots: cut in 36 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the left lens (top, 72% of the other side). Not published -
+Model loaded: egeorcun/lucida at 1024 px
     thin dark rim: about 6 px thick, edge band 2 px (was 15) so the line keeps a solid core
     rim type: not set (0 clean lens holes)
-    lens step: lenses 69845 + 69274 px (found by two openings, SAM: nothing to add); 117254 pixels of glass cleared
-    AI ruler, after the lens openings: 10068 px of sheet taken off
-    sheet-ring peel (local wall colour): 576 px taken off the edge
-    AI outer edge: 26899 px of the outline from the AI, 157 px kept the robot's (they disagree there), 429 px kept because the photo disagreed, 74 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 921 px changed
-    levelled: the frame was 1.0 degrees off, turned straight
+    lens step: lenses 69845 + 69274 px (found by two openings, SAM: nothing to add); 117214 pixels of glass cleared
+    sheet-ring peel (local wall colour): 621 px taken off the edge
+    AI outer edge: 27006 px of the outline from the AI, 32 px kept the robot's (they disagree there), 1251 px kept because the photo disagreed, 0 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 1035 px changed
+    levelled: the frame was 0.8 degrees off, turned straight
     size check: frame works out at 134 mm (typed 54 + 20 -> about 147 mm expected)
     glass check: the demo is clear (0.0% left)
     the frame fills 60% of the photo's width
-    WHOLE-FRAME PIXEL CHECK: 32288 px of frame measured on the photo; 8016 px the cut had lost put back from the photo; check: 0 missing
-    THE TWO SIDES MATCH: 3921 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
-    AI ruler, after the whole-frame pixel check: 4988 px of sheet taken off
+    WHOLE-FRAME PIXEL CHECK: 33106 px of frame measured on the photo; 8097 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 4972 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
     ring: thin dark-wire frame (the line is about 7 px wide) -- the wire repair is used, not the plastic-rim one
     ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
-    ring: 3 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
-    rim check after closing the ring: saved picture 77% | repaired pixels counted as solid 77%
-    AI ruler: 480 px of the frame's own colour made solid again
-    AI ruler, after the rim repair: 123 px left in (the rim check would fail without them)
-    RIM CHECK: both rims match (thinnest spot 77% of the other side)
+    ring: 1060 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
+    rim check after closing the ring: saved picture 72% | repaired pixels counted as solid 72%
+    RIM CHECK: left rim only 72% of the other side near the top -> kept off the website
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (1046x466)
+    L LUCIDA (for see-through materials), looks at 1024 dots: cut in 32 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the left lens (top, 72% of the other side). Not published -
+Model loaded: egeorcun/lucida at 2048 px
+    thin dark rim: about 6 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (3 clean lens holes)
+    lens step: lenses 69845 + 69274 px (found by two openings, SAM: nothing to add); 48322 pixels of glass cleared
+    sheet-ring peel (local wall colour): 646 px taken off the edge
+    AI outer edge: 25623 px of the outline from the AI, 1027 px kept the robot's (they disagree there), 819 px kept because the photo disagreed, 53 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 807 px changed
+    levelled: the frame was 0.8 degrees off, turned straight
+    size check: frame works out at 134 mm (typed 54 + 20 -> about 147 mm expected)
+    glass check: the demo is clear (0.0% left)
+    the frame fills 60% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 33608 px of frame measured on the photo; 10533 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 5018 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    ring: thin dark-wire frame (the line is about 7 px wide) -- the wire repair is used, not the plastic-rim one
+    ring: 1 px of the dark line brought back from the photo (10 directions had lost it)
+    ring: 339 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
+    rim check after closing the ring: saved picture 40% | repaired pixels counted as solid 40%
+    trim of pale bits skipped: it would have broken or thinned the lower rim below the approval limit
+    RIM CHECK: left rim only 40% of the other side near the outer side -> kept off the website
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (1047x465)
+    L2 LUCIDA, looks at 2048 dots: cut in 99 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the left lens (outer side, 40% of the other side). Not publ
+Model loaded: ZhengPeng7/BiRefNet_HR at 2048 px
+    thin dark rim: about 6 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (0 clean lens holes)
+    lens step: lenses 69845 + 69274 px (found by two openings, SAM: nothing to add); 117269 pixels of glass cleared
+    sheet-ring peel (local wall colour): 665 px taken off the edge
+    AI outer edge: 27066 px of the outline from the AI, 12 px kept the robot's (they disagree there), 653 px kept because the photo disagreed, 69 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 1212 px changed
+    levelled: the frame was 0.8 degrees off, turned straight
+    size check: frame works out at 134 mm (typed 54 + 20 -> about 147 mm expected)
+    glass check: the demo is clear (0.0% left)
+    the frame fills 60% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 33804 px of frame measured on the photo; 8779 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 5018 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    ring: thin dark-wire frame (the line is about 7 px wide) -- the wire repair is used, not the plastic-rim one
+    ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
+    ring: 556 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
+    rim check after closing the ring: saved picture 72% | repaired pixels counted as solid 72%
+    trim of pale bits skipped: it would have broken or thinned the lower rim below the approval limit
+    RIM CHECK: left rim only 72% of the other side near the top -> kept off the website
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (1047x465)
+    B BiRefNet HR, looks at 2048 dots: cut in 103 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the left lens (top, 72% of the other side). Not published -
+Model loaded: ZhengPeng7/BiRefNet_HR-matting at 2048 px
+    thin dark rim: about 6 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (2 clean lens holes)
+    lens step: lenses 69845 + 69274 px (found by two openings, SAM: nothing to add); 11827 pixels of glass cleared
+    sheet-ring peel (local wall colour): 187 px taken off the edge
+    AI outer edge: 24292 px of the outline from the AI, 1661 px kept the robot's (they disagree there), 241 px kept because the photo disagreed, 2 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 112 px changed
+    levelled: the frame was 0.9 degrees off, turned straight
+    size check: frame works out at 134 mm (typed 54 + 20 -> about 147 mm expected)
+    glass check: the demo is clear (0.0% left)
+    the frame fills 60% of the photo's width
+    whole-frame pixel check not used: 49940 of 69146 frame pixels missing -- too many to be the cut's fault, left for a person
+    ring: thin dark-wire frame (the line is about 6 px wide) -- the wire repair is used, not the plastic-rim one
+    ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
+    rim check after closing the ring: saved picture 52% | repaired pixels counted as solid 52%
+    RIM CHECK: right rim only 52% of the other side near the outer side -> kept off the website
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (1038x462)
-    SPARKS 235, with the AI ruler: 179 s -- robot's checks pass
+    C BiRefNet HR-matting, 2048 dots, soft edges: cut in 105 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the right lens (outer side, 52% of the other side). Not pub
+    thin dark rim: about 6 px thick, edge band 2 px (was 15) so the line keeps a solid core
     rim type: not set (0 clean lens holes)
-    lens step: lenses 55572 + 54530 px (found by two openings, SAM: nothing to add); 101797 pixels of glass cleared
-    sheet-ring peel (local wall colour): 7232 px taken off the edge
-    AI outer edge: 31610 px of the outline from the AI, 13524 px kept the robot's (they disagree there), 5393 px kept because the photo disagreed, 182 see-through rim px made solid, 1 pin-holes closed, 33 specks on the sheet cleared, 1273 px changed
+    lens step: lenses 69845 + 69274 px (found by two openings, SAM: nothing to add); 116932 pixels of glass cleared
+    sheet-ring peel (local wall colour): 475 px taken off the edge
+    AI outer edge: 27076 px of the outline from the AI, 21 px kept the robot's (they disagree there), 1403 px kept because the photo disagreed, 12 see-through rim px made solid, 0 pin-holes closed, 0 specks on the sheet cleared, 1462 px changed
+    levelled: the frame was 0.8 degrees off, turned straight
+    size check: frame works out at 134 mm (typed 54 + 20 -> about 147 mm expected)
     glass check: the demo is clear (0.0% left)
-    the frame fills 59% of the photo's width
-    WHOLE-FRAME PIXEL CHECK: 32903 px of frame measured on the photo; 3567 px the cut had lost put back from the photo; check: 0 missing
-    THE TWO SIDES MATCH: 875 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
-    ring: thin dark-wire frame (the line is about 6 px wide) -- the wire repair is used, not the plastic-rim one
+    the frame fills 60% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 33583 px of frame measured on the photo; 8919 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 5018 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    ring: thin dark-wire frame (the line is about 7 px wide) -- the wire repair is used, not the plastic-rim one
     ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
-    ring: 5894 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
-    rim check after closing the ring: saved picture BROKEN | repaired pixels counted as solid BROKEN
-    RIM CHECK: the rim is broken through -> kept off the website
+    ring: 422 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
+    rim check after closing the ring: saved picture 76% | repaired pixels counted as solid 76%
+    trimmed 151 px of pale wall/floor beyond the rim's dark outer edge (final rim balance 76%, used for the decision)
+    RIM CHECK: both rims match (thinnest spot 76% of the other side)
     arms above the frame: 0.0% (below 2.5%, no note)
-    shop photo on white made (1002x427)
-    MICHAL JACK IRON 23129 C3, today: 72 s -- robot's checks: Robot check: the rim came out broken (a lens is open to the outside). Not published -- needs a look,
-    rim type: not set (0 clean lens holes)
-    lens step: lenses 55572 + 54530 px (found by two openings, SAM: nothing to add); 101797 pixels of glass cleared
-    AI ruler, after the lens openings: 12273 px of sheet taken off
-    sheet-ring peel (local wall colour): 3223 px taken off the edge
-    AI outer edge: 26900 px of the outline from the AI, 13199 px kept the robot's (they disagree there), 2899 px kept because the photo disagreed, 209 see-through rim px made solid, 14 pin-holes closed, 11 specks on the sheet cleared, 1643 px changed
-    glass check: the demo is clear (0.0% left)
-    the frame fills 59% of the photo's width
-    WHOLE-FRAME PIXEL CHECK: 32751 px of frame measured on the photo; 4438 px the cut had lost put back from the photo; check: 0 missing
-    THE TWO SIDES MATCH: 875 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
-    AI ruler, after the whole-frame pixel check: 2098 px of sheet taken off
-    ring: thin dark-wire frame (the line is about 6 px wide) -- the wire repair is used, not the plastic-rim one
-    ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
-    ring: 1745 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
-    rim check after closing the ring: saved picture 13% | repaired pixels counted as solid 13%
-    AI ruler: 556 px of the frame's own colour made solid again
-    AI ruler, after the rim repair: 131 px left in (the rim check would fail without them)
-    RIM CHECK: left rim only 13% of the other side near the top -> kept off the website
-    arms above the frame: 0.0% (below 2.5%, no note)
-    shop photo on white made (1002x427)
-    MICHAL JACK IRON 23129 C3, with the AI ruler: 202 s -- robot's checks: Robot check: the rim came out thinner on the left lens (top, 13% of the other side). Not published -
-  AI RULER TEST ready -- open ai-ruler.md in the vg-cutter repo to see the pictures
+    shop photo on white made (1047x464)
+    E BEN2, at the photo's own size: cut in 28 s
+    SPARKS 235: A 69.6%; L 72.6%
+  AI SCAN TEST ready -- open ai-scan.md in the vg-cutter repo to see the pictures
