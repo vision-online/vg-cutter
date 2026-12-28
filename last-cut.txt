@@ -1,37 +1,38 @@
-Run 12920  Sun Dec 27 21:52:35 UTC 2026
+Run 12975  Mon Dec 28 06:39:12 UTC 2026
 
-    AI outer edge: 36973 px of the outline from the AI, 941 px kept the robot's (they disagree there), 10937 px kept because the photo disagreed, 4 see-through rim px made solid, 14 pin-holes closed, 0 specks on the sheet cleared, 1185 px changed
     glass check: the demo is clear (0.0% left)
     the frame fills 57% of the photo's width
-    WHOLE-FRAME PIXEL CHECK: 24490 px of frame measured on the photo; 2372 px the cut had lost put back from the photo; check: 0 missing
+    WHOLE-FRAME PIXEL CHECK: 24977 px of frame measured on the photo; 1074 px the cut had lost put back from the photo; check: 0 missing
     THE TWO SIDES MATCH: 868 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
-    ring: thin dark-wire frame (the line is about 5 px wide) -- the wire repair is used, not the plastic-rim one
-    ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
-    ring: 1761 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
-    rim check after closing the ring: saved picture BROKEN | repaired pixels counted as solid BROKEN
-    RIM CHECK: the rim is broken through -> kept off the website
-    arms above the frame: 0.0% (below 2.5%, no note)
-    shop photo on white made (980x405)
-    L LUCIDA (for see-through materials), looks at 1024 dots: cut in 42 s -- the robot's checks would REJECT it: Robot check: the rim came out broken (a lens is open to the outside). Not published -- needs a look,
-Model loaded: ZhengPeng7/BiRefNet at 1024 px
-    rim type: not set (0 clean lens holes)
-    lens step: lenses 49971 + 50351 px (found by two openings, SAM: nothing to add); 94350 pixels of glass cleared
-    sheet-ring peel (local wall colour): 7067 px taken off the edge
-    AI outer edge: 28150 px of the outline from the AI, 6721 px kept the robot's (they disagree there), 3828 px kept because the photo disagreed, 580 see-through rim px made solid, 2 pin-holes closed, 7 specks on the sheet cleared, 2508 px changed
-    glass check: the demo is clear (0.0% left)
-    the frame fills 57% of the photo's width
-    WHOLE-FRAME PIXEL CHECK: 24995 px of frame measured on the photo; 1047 px the cut had lost put back from the photo; check: 0 missing
-    THE TWO SIDES MATCH: 868 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    RIM RESCUE (test): joined at the end: 2476 dots of frame added from the second scan; 2 lens opening(s) found in its rim
     ring: thin dark-wire frame (the line is about 4 px wide) -- the wire repair is used, not the plastic-rim one
     ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
     ring: the pale fill was left in place -- taking it away would have opened the ring (the dark line is not whole there)
-    rim check after closing the ring: saved picture 67% | repaired pixels counted as solid 67%
-    trim of pale bits skipped: it would have broken or thinned the lower rim below the approval limit
-    RIM CHECK: right rim only 67% of the other side near the bottom -> kept off the website
+    rim check after closing the ring: saved picture 66% | repaired pixels counted as solid 66%
+    trimmed 224 px of pale wall/floor beyond the rim's dark outer edge (final rim balance 83%, used for the decision)
+    RIM CHECK: both rims match (thinnest spot 83% of the other side)
     arms above the frame: 0.0% (below 2.5%, no note)
-    shop photo on white made (981x409)
-    R RIM RESCUE: today's scan + Lucida's rim; inside the lens openings as today: cut in 83 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the right lens (bottom, 67% of the other side). Not publish
-    MICHAL JACK IRON 23117 C5: A 92.6%; L 100.0%; R 92.4%
+    shop photo on white made (993x410)
+    R RIM RESCUE, joined at the END: today's cut + Lucida's rim; lens openings as today: cut in 69 s
+    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (2 clean lens holes)
+    lens step: lenses 49971 + 50351 px (found by two openings, SAM: nothing to add); 11503 pixels of glass cleared
+    sheet-ring peel (local wall colour): 4336 px taken off the edge
+    AI outer edge: 37309 px of the outline from the AI, 697 px kept the robot's (they disagree there), 6027 px kept because the photo disagreed, 53 see-through rim px made solid, 4 pin-holes closed, 0 specks on the sheet cleared, 2504 px changed
+    glass check: the demo is clear (0.1% left)
+    the frame fills 57% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 24669 px of frame measured on the photo; 1554 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 868 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    ring: thin dark-wire frame (the line is about 5 px wide) -- the wire repair is used, not the plastic-rim one
+    ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
+    ring: the pale fill was left in place -- taking it away would have opened the ring (the dark line is not whole there)
+    rim check after closing the ring: saved picture 79% | repaired pixels counted as solid 79%
+    trimmed 10 px of pale wall/floor beyond the rim's dark outer edge (final rim balance 79%, used for the decision)
+    RIM CHECK: both rims match (thinnest spot 79% of the other side)
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (984x406)
+    W withoutBG Open, at the photo's own size: cut in 18 s
+    MICHAL JACK IRON 23117 C5: A 92.6%; R 92.0%; W 100.0%
 Model loaded: ZhengPeng7/BiRefNet at 1024 px
     rim type: not set (0 clean lens holes)
     lens step: lenses 55572 + 54530 px (found by two openings, SAM: nothing to add); 101797 pixels of glass cleared
@@ -48,45 +49,45 @@ Model loaded: ZhengPeng7/BiRefNet at 1024 px
     RIM CHECK: the rim is broken through -> kept off the website
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (1002x427)
-    A ROBOT TODAY: BiRefNet, looks at 1024 dots: cut in 60 s -- the robot's checks would REJECT it: Robot check: the rim came out broken (a lens is open to the outside). Not published -- needs a look,
-Model loaded: egeorcun/lucida at 1024 px
-    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
-    rim type: not set (1 clean lens holes)
-    lens step: lenses 55572 + 54530 px (found by two openings, SAM: nothing to add); 8525 pixels of glass cleared
-    sheet-ring peel (local wall colour): 4021 px taken off the edge
-    AI outer edge: 44383 px of the outline from the AI, 1374 px kept the robot's (they disagree there), 9136 px kept because the photo disagreed, 39 see-through rim px made solid, 57 pin-holes closed, 0 specks on the sheet cleared, 1158 px changed
-    glass check: the demo is clear (0.0% left)
-    the frame fills 59% of the photo's width
-    WHOLE-FRAME PIXEL CHECK: 32645 px of frame measured on the photo; 2972 px the cut had lost put back from the photo; check: 0 missing
-    THE TWO SIDES MATCH: 875 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
-    ring: right lens -- rim rebuilt round the lens shape: 10 directions open, 2 thinner than the other lens (rim 6-15 px thick there)
-    ring: right lens -- rim rebuilt round the lens shape: 0 directions open, 1 thinner than the other lens (rim 15-15 px thick there)
-    ring: left lens -- closed, 62 px of rim brought back (traced, rim 8 px thick)
-    ring: 299 px of hairline cracks in the rim sealed
-    rim check after closing the ring: saved picture 22% | repaired pixels counted as solid 22%
-    trim of pale bits skipped: it would have broken or thinned the lower rim below the approval limit
-    RIM CHECK: right rim only 22% of the other side near the bottom -> kept off the website
-    arms above the frame: 0.0% (below 2.5%, no note)
-    shop photo on white made (1002x427)
-    L LUCIDA (for see-through materials), looks at 1024 dots: cut in 41 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the right lens (bottom, 22% of the other side). Not publish
+    A ROBOT TODAY: BiRefNet, looks at 1024 dots: cut in 55 s -- the robot's checks would REJECT it: Robot check: the rim came out broken (a lens is open to the outside). Not published -- needs a look,
 Model loaded: ZhengPeng7/BiRefNet at 1024 px
     rim type: not set (0 clean lens holes)
-    lens step: lenses 55572 + 54530 px (found by two openings, SAM: nothing to add); 101827 pixels of glass cleared
-    sheet-ring peel (local wall colour): 7251 px taken off the edge
-    AI outer edge: 31615 px of the outline from the AI, 13551 px kept the robot's (they disagree there), 5892 px kept because the photo disagreed, 184 see-through rim px made solid, 1 pin-holes closed, 35 specks on the sheet cleared, 1255 px changed
+    lens step: lenses 55572 + 54530 px (found by two openings, SAM: nothing to add); 101797 pixels of glass cleared
+    sheet-ring peel (local wall colour): 7232 px taken off the edge
+    AI outer edge: 31610 px of the outline from the AI, 13524 px kept the robot's (they disagree there), 5393 px kept because the photo disagreed, 182 see-through rim px made solid, 1 pin-holes closed, 33 specks on the sheet cleared, 1273 px changed
     glass check: the demo is clear (0.0% left)
     the frame fills 59% of the photo's width
-    WHOLE-FRAME PIXEL CHECK: 32904 px of frame measured on the photo; 3483 px the cut had lost put back from the photo; check: 0 missing
+    WHOLE-FRAME PIXEL CHECK: 32903 px of frame measured on the photo; 3567 px the cut had lost put back from the photo; check: 0 missing
+    THE TWO SIDES MATCH: 875 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
+    RIM RESCUE (test): joined at the end: 2438 dots of frame added from the second scan; 1 lens opening(s) found in its rim; where none was found the robot's own lens opening was used
+    ring: thin dark-wire frame (the line is about 6 px wide) -- the wire repair is used, not the plastic-rim one
+    ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
+    ring: 6774 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
+    rim check after closing the ring: saved picture 3% | repaired pixels counted as solid 3%
+    trim of pale bits skipped: it would have broken or thinned the lower rim below the approval limit
+    note: the rim under the lenses is 15% as thick as the rest of its own ring (shown only, not a rejection; a frame with a heavy top rim reads low by nature)
+    RIM CHECK: left rim only 3% of the other side near the top -> kept off the website
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (1038x435)
+    R RIM RESCUE, joined at the END: today's cut + Lucida's rim; lens openings as today: cut in 74 s -- the robot's checks would REJECT it: Robot check: the rim came out thinner on the left lens (top, 3% of the other side). Not published --
+    thin dark rim: about 4 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (2 clean lens holes)
+    lens step: lenses 55572 + 54530 px (found by two openings, SAM: nothing to add); 11660 pixels of glass cleared
+    sheet-ring peel (local wall colour): 5088 px taken off the edge
+    AI outer edge: 40933 px of the outline from the AI, 899 px kept the robot's (they disagree there), 7221 px kept because the photo disagreed, 101 see-through rim px made solid, 44 pin-holes closed, 0 specks on the sheet cleared, 1274 px changed
+    glass check: the demo is clear (0.0% left)
+    the frame fills 59% of the photo's width
+    WHOLE-FRAME PIXEL CHECK: 32753 px of frame measured on the photo; 3259 px the cut had lost put back from the photo; check: 0 missing
     THE TWO SIDES MATCH: 875 px of rim that only one side's edge lines showed were measured from the other side (a clear rim on the white sheet)
     ring: thin dark-wire frame (the line is about 6 px wide) -- the wire repair is used, not the plastic-rim one
     ring: no dark pixels to bring back (the line was not lost, or the photo shows none there)
-    ring: 5890 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
+    ring: 3064 px of pale fill taken away (outside the line, and the extra-wide pale band inside it)
     rim check after closing the ring: saved picture BROKEN | repaired pixels counted as solid BROKEN
     RIM CHECK: the rim is broken through -> kept off the website
     arms above the frame: 0.0% (below 2.5%, no note)
-    shop photo on white made (1002x428)
-    R RIM RESCUE: today's scan + Lucida's rim; inside the lens openings as today: cut in 87 s -- the robot's checks would REJECT it: Robot check: the rim came out broken (a lens is open to the outside). Not published -- needs a look,
-    MICHAL JACK IRON 23129 C3: A 98.1%; L 98.5%; R 98.1%
+    shop photo on white made (1002x427)
+    W withoutBG Open, at the photo's own size: cut in 17 s -- the robot's checks would REJECT it: Robot check: the rim came out broken (a lens is open to the outside). Not published -- needs a look,
+    MICHAL JACK IRON 23129 C3: A 98.1%; R 97.9%; W 98.1%
 Model loaded: ZhengPeng7/BiRefNet at 1024 px
     rim type: not set (0 clean lens holes)
     lens step skipped, nothing changed: no rim line and no two lens openings found
@@ -96,27 +97,26 @@ Model loaded: ZhengPeng7/BiRefNet at 1024 px
     the frame fills 59% of the photo's width
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (1008x428)
-    A ROBOT TODAY: BiRefNet, looks at 1024 dots: cut in 51 s -- the robot's checks would REJECT it: Robot check: the glass did not clear fully -- part of a demo lens is still solid, so the customer wo
-Model loaded: egeorcun/lucida at 1024 px
-    thin dark rim: about 3 px thick, edge band 2 px (was 15) so the line keeps a solid core
-    rim type: not set (1 clean lens holes)
-    lens step skipped, nothing changed: no rim line and no two lens openings found
-    sheet-ring peel (local wall colour): 5103 px taken off the edge
-    AI outer edge: 39669 px of the outline from the AI, 2158 px kept the robot's (they disagree there), 9586 px kept because the photo disagreed, 5 see-through rim px made solid, 1 pin-holes closed, 0 specks on the sheet cleared, 379 px changed
-    GLASS CHECK: the demo lenses did not clear (openings found: 0) -> kept off the website
-    the frame fills 59% of the photo's width
-    arms above the frame: 0.0% (below 2.5%, no note)
-    shop photo on white made (1008x429)
-    L LUCIDA (for see-through materials), looks at 1024 dots: cut in 35 s -- the robot's checks would REJECT it: Robot check: the glass did not clear fully -- part of a demo lens is still solid, so the customer wo
+    A ROBOT TODAY: BiRefNet, looks at 1024 dots: cut in 46 s -- the robot's checks would REJECT it: Robot check: the glass did not clear fully -- part of a demo lens is still solid, so the customer wo
 Model loaded: ZhengPeng7/BiRefNet at 1024 px
     rim type: not set (0 clean lens holes)
     lens step skipped, nothing changed: no rim line and no two lens openings found
-    sheet-ring peel (local wall colour): 8375 px taken off the edge
-    AI outer edge: 29531 px of the outline from the AI, 1471 px kept the robot's (they disagree there), 8150 px kept because the photo disagreed, 312 see-through rim px made solid, 2 pin-holes closed, 0 specks on the sheet cleared, 1595 px changed
+    sheet-ring peel (local wall colour): 8387 px taken off the edge
+    AI outer edge: 27950 px of the outline from the AI, 2357 px kept the robot's (they disagree there), 6190 px kept because the photo disagreed, 304 see-through rim px made solid, 2 pin-holes closed, 0 specks on the sheet cleared, 1623 px changed
+    GLASS CHECK: the demo lenses did not clear (openings found: 0) -> kept off the website
+    the frame fills 59% of the photo's width
+    arms above the frame: 0.0% (below 2.5%, no note)
+    shop photo on white made (1008x428)
+    R RIM RESCUE, joined at the END: today's cut + Lucida's rim; lens openings as today: cut in 63 s -- the robot's checks would REJECT it: Robot check: the glass did not clear fully -- part of a demo lens is still solid, so the customer wo
+    thin dark rim: about 3 px thick, edge band 2 px (was 15) so the line keeps a solid core
+    rim type: not set (2 clean lens holes)
+    lens step skipped, nothing changed: no rim line and no two lens openings found
+    sheet-ring peel (local wall colour): 7444 px taken off the edge
+    AI outer edge: 37864 px of the outline from the AI, 1928 px kept the robot's (they disagree there), 7474 px kept because the photo disagreed, 60 see-through rim px made solid, 11 pin-holes closed, 0 specks on the sheet cleared, 1361 px changed
     GLASS CHECK: the demo lenses did not clear (openings found: 0) -> kept off the website
     the frame fills 59% of the photo's width
     arms above the frame: 0.0% (below 2.5%, no note)
     shop photo on white made (1008x429)
-    R RIM RESCUE: today's scan + Lucida's rim; inside the lens openings as today: cut in 77 s -- the robot's checks would REJECT it: Robot check: the glass did not clear fully -- part of a demo lens is still solid, so the customer wo
-    MICHAL JACK IRON 23129 C2: A 88.1%; L 100.0% (3 pieces); R 88.6%
+    W withoutBG Open, at the photo's own size: cut in 12 s -- the robot's checks would REJECT it: Robot check: the glass did not clear fully -- part of a demo lens is still solid, so the customer wo
+    MICHAL JACK IRON 23129 C2: A 88.1%; R 88.1%; W 99.7% (4 pieces)
   AI SCAN TEST ready -- open ai-scan.md in the vg-cutter repo to see the pictures
